@@ -1,2 +1,1 @@
-
-Set-Content -Path "C:\message.txt" -Value "Hello! This text was created from GitHub."
+Set-Content -Path "$env:USERPROFILE\message.txt" -Value "Hello! This text was created from GitHub."
